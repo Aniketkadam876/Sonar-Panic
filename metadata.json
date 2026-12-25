@@ -1,0 +1,6 @@
+{
+  "name": "SONAR PANIC",
+  "description": "Fast-paced vertical 9:16 neon sonar survival arcade game. Pulse to reveal hidden deadly obstacles before they fade into total darkness—but don't overcharge the Noise Meter or the Red Hunter Drone will find you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
